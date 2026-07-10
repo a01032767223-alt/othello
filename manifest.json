@@ -1,0 +1,26 @@
+{
+  "name": "오델로 - 청주맹학교",
+  "short_name": "오델로",
+  "description": "청주맹학교 오델로 게임 - 시각장애인 접근성 지원",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#181d1a",
+  "theme_color": "#181d1a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
